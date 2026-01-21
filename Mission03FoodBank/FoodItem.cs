@@ -1,17 +1,27 @@
+// Represents a single food item in the food bank inventory
 namespace Mission03FoodBank;
 
 public class FoodItem
 {
-   public string Name { get; set; }
-   public string Category { get; set; }
-   public int Quantity { get; set; }
-   public DateTime ExpirationDate { get; set; }
+    // Name of the food item (ex: "Apples")
+    public string Name { get; set; }
 
-   public FoodItem(string name, string category, int quantity, DateTime expirationDate)
-   {
-      Name = name;
-      Category = category;
-      Quantity = quantity;
-      ExpirationDate = expirationDate;
-   }
+    // Category the food belongs to (ex: "Produce", "Canned Goods")
+    public string Category { get; set; }
+
+    // Quantity of this food item available
+    public int Quantity { get; set; }
+
+    // Expiration date of the food item
+    public DateTime ExpirationDate { get; set; }
+
+    // Constructor used to create a new food item
+    // Requires all necessary information at creation
+    public FoodItem(string name, string category, int quantity, DateTime expirationDate)
+    {
+        Name = name;
+        Category = category;
+        Quantity = quantity;
+        ExpirationDate = expirationDate;
+    }
 }

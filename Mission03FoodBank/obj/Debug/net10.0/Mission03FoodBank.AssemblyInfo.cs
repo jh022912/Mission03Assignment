@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Mission03FoodBank")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b9e5ab226290a37e2cc04c1dcd4ae5ec970d45b9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ff72da3a21602a8a2dd28d6b263e8700d927757f")]
 [assembly: System.Reflection.AssemblyProductAttribute("Mission03FoodBank")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Mission03FoodBank")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
