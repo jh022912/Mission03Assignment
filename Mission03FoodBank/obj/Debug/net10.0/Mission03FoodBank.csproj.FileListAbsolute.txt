@@ -1,0 +1,15 @@
+/Users/jacobharrison/RiderProjects/Mission03FoodBank/Mission03FoodBank/bin/Debug/net10.0/Mission03FoodBank
+/Users/jacobharrison/RiderProjects/Mission03FoodBank/Mission03FoodBank/bin/Debug/net10.0/Mission03FoodBank.deps.json
+/Users/jacobharrison/RiderProjects/Mission03FoodBank/Mission03FoodBank/bin/Debug/net10.0/Mission03FoodBank.runtimeconfig.json
+/Users/jacobharrison/RiderProjects/Mission03FoodBank/Mission03FoodBank/bin/Debug/net10.0/Mission03FoodBank.dll
+/Users/jacobharrison/RiderProjects/Mission03FoodBank/Mission03FoodBank/bin/Debug/net10.0/Mission03FoodBank.pdb
+/Users/jacobharrison/RiderProjects/Mission03FoodBank/Mission03FoodBank/obj/Debug/net10.0/Mission03FoodBank.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jacobharrison/RiderProjects/Mission03FoodBank/Mission03FoodBank/obj/Debug/net10.0/Mission03FoodBank.AssemblyInfoInputs.cache
+/Users/jacobharrison/RiderProjects/Mission03FoodBank/Mission03FoodBank/obj/Debug/net10.0/Mission03FoodBank.AssemblyInfo.cs
+/Users/jacobharrison/RiderProjects/Mission03FoodBank/Mission03FoodBank/obj/Debug/net10.0/Mission03FoodBank.csproj.CoreCompileInputs.cache
+/Users/jacobharrison/RiderProjects/Mission03FoodBank/Mission03FoodBank/obj/Debug/net10.0/Mission03FoodBank.dll
+/Users/jacobharrison/RiderProjects/Mission03FoodBank/Mission03FoodBank/obj/Debug/net10.0/refint/Mission03FoodBank.dll
+/Users/jacobharrison/RiderProjects/Mission03FoodBank/Mission03FoodBank/obj/Debug/net10.0/Mission03FoodBank.pdb
+/Users/jacobharrison/RiderProjects/Mission03FoodBank/Mission03FoodBank/obj/Debug/net10.0/Mission03FoodBank.genruntimeconfig.cache
+/Users/jacobharrison/RiderProjects/Mission03FoodBank/Mission03FoodBank/obj/Debug/net10.0/ref/Mission03FoodBank.dll
+/Users/jacobharrison/RiderProjects/Mission03FoodBank/Mission03FoodBank/obj/Debug/net10.0/Mission03FoodBank.sourcelink.json
